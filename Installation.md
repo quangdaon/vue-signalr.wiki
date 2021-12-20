@@ -29,3 +29,7 @@ The plugin accepts a configuration object with the following values:
 | prebuild             | No       | Hook to modify the connection builder before the connection is built                                     |
 | automaticReconnect   | No       | When true, the connection will automatically attempt to reconnect; _Default: false_                    |
 | automaticUnsubscribe | No       | When true, events will automatically be unsubscribed when a component is destroyed; _Default: true_ |
+
+### Accessing SignalR Directly
+
+If the built-in configuration options are not enough for you, Vue SignalR exposes both the connection and the builder itself. The connection is accessible through `signalr.connection` during normal usage (see [Usage](#usage) below). In order to hook into the builder, you need to pass a `prebuild` method in the configuration object upon initialization. For example:

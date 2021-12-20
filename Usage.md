@@ -28,7 +28,7 @@ interface MyObject {
 }
 ```
 
-#### Receiving Messages
+### Receiving Messages
 
 If you used tokens mentioned above:
 
@@ -46,7 +46,7 @@ signalr.on('MessageReceived', message => console.log(message.prop)); // Data obj
 signalr.on<MyObject>('MessageReceived', message => console.log(message.prop));
 ```
 
-#### Unsubscribing
+### Unsubscribing
 
 If `automaticUnsubscribe` is configured (enabled by default), Vue SignalR will automatically unsubscribe from all events called within a component when the component is destroyed. If you need to programmatically unsubscribe from an event, you can use `signalr.off`.
 
@@ -72,7 +72,7 @@ signalr.on(MessageReceived, messageReceivedCallback, true);
 signalr.on(MessageReceived, messageReceivedCallback, false);
 ```
 
-#### Sending Message
+### Sending Message
 
 To send a message to the server, you can either `invoke` a command if you are expecting a response, or `send` a command without waiting for an acknowledgement. Same rules regarding tokens above apply to both methods.
 

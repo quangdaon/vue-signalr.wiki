@@ -1,5 +1,3 @@
-## Usage
-
 This plugin provides a composable function to inject the SignalR service:
 
 ```typescript

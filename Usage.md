@@ -19,11 +19,11 @@ For type safety, I recommend declaring constant tokens. As an example:
 import { MyObject } from '@/models/my-object';
 import { HubCommandToken, HubEventToken } from '@quangdao/vue-signalr';
 
-const SendMessage: HubCommandToken<MyObject> = 'SendMessage';
-const MessageReceived: HubEventToken<MyObject> = 'MessageReceived';
+export const SendMessage: HubCommandToken<MyObject> = 'SendMessage';
+export const MessageReceived: HubEventToken<MyObject> = 'MessageReceived';
 
 // models/my-object.ts
-interface MyObject {
+export interface MyObject {
   prop: string;
 }
 ```
@@ -38,7 +38,7 @@ setup() {
 }
 ```
 
-Alternative, you can pass in the method name as a string, with an optional type argument for the data:
+Alternatively, you can pass in the method name as a string, with an optional type argument for the data:
 
 ```typescript
 // Both of these work:

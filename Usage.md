@@ -48,7 +48,7 @@ signalr.on<MyObject>('MessageReceived', message => console.log(message.prop));
 
 ### Unsubscribing
 
-If `automaticUnsubscribe` is configured (enabled by default), Vue SignalR will automatically unsubscribe from all events called within a component when the component is destroyed. If you need to programmatically unsubscribe from an event, you can use `signalr.off`.
+If [`automaticUnsubscribe`](https://github.com/quangdaon/vue-signalr/wiki/Installation#configuration) is configured (enabled by default), Vue SignalR will automatically unsubscribe from all events called within a component when the component is destroyed. If you need to programmatically unsubscribe from an event, you can use `signalr.off`.
 
 Same rules regarding tokens above apply here.
 

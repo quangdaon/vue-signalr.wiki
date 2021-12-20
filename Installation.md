@@ -32,4 +32,4 @@ The plugin accepts a configuration object with the following values:
 
 ### Accessing SignalR Directly
 
-If the built-in configuration options are not enough for you, Vue SignalR exposes both the connection and the builder itself. The connection is accessible through `signalr.connection` during normal usage (see [Usage](#usage) below). In order to hook into the builder, you need to pass a `prebuild` method in the configuration object upon initialization. For example:
+If the built-in configuration options are not enough for you, Vue SignalR exposes both the connection and the builder itself. The connection is accessible through `signalr.connection` during normal usage (see [Usage](usage)). In order to hook into the builder, you need to pass a `prebuild` method in the configuration object upon initialization. For example:
